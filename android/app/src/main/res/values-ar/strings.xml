@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">VideoAI</string>
+    <string name="app_subtitle">أبسط وأسهل صانع فيديو ومعدل صور بالذكاء الاصطناعي</string>
+    <string name="tagline">مونتاج احترافي بلمسة واحدة بدون تعقيد — أسهل من كاب كات</string>
+
+    <!-- الإجراءات الرئيسية -->
+    <string name="create_video">إنشاء فيديو</string>
+    <string name="create_video_desc">ابدأ مشروعاً جديداً، ادمج المقاطع والصور وركب النصوص والموسيقى</string>
+    <string name="text_to_video">نص إلى فيديو</string>
+    <string name="text_to_video_desc">اكتب فكرتك أو السيناريو ودع الذكاء الاصطناعي يقسمه لمشاهد جاهزة للمونتاج</string>
+    <string name="photos_to_video">صور إلى فيديو</string>
+    <string name="photos_to_video_desc">اختر صورك وسيحولها التطبيق تلقائياً لفيديو رائع مع مؤثرات وموسيقى</string>
+    <string name="edit_photo">تعديل صورة</string>
+    <string name="edit_photo_desc">إزالة الخلفية، تحسين الجودة، حذف العناصر غير المرغوبة وإضافة تفاصيل ذكية</string>
+
+    <!-- الأقسام -->
+    <string name="my_projects">مشاريعي</string>
+    <string name="new_project">مشروع جديد</string>
+    <string name="no_projects_yet">لا توجد مشاريع سابقة بعد</string>
+    <string name="start_first_project">ابدأ مشروعك الأول الآن واستمتع بالسهولة!</string>
+    <string name="trending_templates">أفكار وقوالب ملهمة</string>
+    <string name="explore_now">استكشف</string>
+    <string name="edit">تعديل</string>
+    <string name="delete">حذف</string>
+    <string name="duplicate">نسخ</string>
+    <string name="export">تصدير</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="done">تم</string>
+    <string name="back">رجوع</string>
+
+    <!-- محرر الفيديو -->
+    <string name="video_editor">محرر الفيديو</string>
+    <string name="add_media">إضافة وسائط</string>
+    <string name="text">نص</string>
+    <string name="add_text">إضافة نص</string>
+    <string name="music">موسيقى</string>
+    <string name="add_music">إضافة موسيقى</string>
+    <string name="sound_control">التحكم في الصوت</string>
+    <string name="volume">مستوى الصوت</string>
+    <string name="video_ratio">نسبة الفيديو</string>
+    <string name="preview">معاينة الفيديو</string>
+    <string name="trim_clip">قص المقطع</string>
+    <string name="delete_clip">حذف المقطع</string>
+    <string name="seconds">ثوانٍ</string>
+    <string name="download_video">تحميل الفيديو</string>
+
+    <!-- محرر الصور -->
+    <string name="remove_bg">إزالة الخلفية</string>
+    <string name="enhance_photo">تحسين الصورة</string>
+    <string name="change_bg">تغيير الخلفية</string>
+    <string name="magic_eraser">إزالة عنصر</string>
+    <string name="add_elements">إضافة عناصر بالوصف</string>
+    <string name="send_to_video_editor">استخدام في محرر الفيديو</string>
+</resources>

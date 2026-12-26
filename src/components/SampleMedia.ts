@@ -1,0 +1,121 @@
+import { VideoClip, AudioTrack } from '../types';
+
+export const SAMPLE_IMAGES = [
+  {
+    id: 'sample-img-1',
+    title: 'شروق سينمائي في الجبال',
+    titleEn: 'Cinematic Mountain Sunrise',
+    url: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=80',
+    category: 'nature',
+  },
+  {
+    id: 'sample-img-2',
+    title: 'أضواء نيون سايبربانك في المدينة',
+    titleEn: 'Cyberpunk Neon City',
+    url: 'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=80',
+    category: 'urban',
+  },
+  {
+    id: 'sample-img-3',
+    title: 'فنجان قهوة الصباح وتصوير احترافي',
+    titleEn: 'Morning Artisan Coffee',
+    url: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80',
+    category: 'lifestyle',
+  },
+  {
+    id: 'sample-img-4',
+    title: 'سيارة رياضية حديثة على الطريق',
+    titleEn: 'Sleek Modern Sportscar',
+    url: 'https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80',
+    category: 'technology',
+  },
+  {
+    id: 'sample-img-5',
+    title: 'أمواج شاطئ الغروب الذهبية',
+    titleEn: 'Golden Ocean Waves',
+    url: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80',
+    category: 'nature',
+  },
+  {
+    id: 'sample-img-6',
+    title: 'شخصية عصرية واستوديو إضاءة',
+    titleEn: 'Fashion Portrait Studio',
+    url: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80',
+    category: 'portrait',
+  },
+];
+
+export const SAMPLE_VIDEOS: VideoClip[] = [
+  {
+    id: 'vid-sample-1',
+    type: 'video',
+    title: 'أجواء الطبيعة والمياه',
+    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=400&q=80',
+    duration: 5,
+    volume: 100,
+    transition: 'zoom',
+    filter: 'vibrant',
+  },
+  {
+    id: 'vid-sample-2',
+    type: 'video',
+    title: 'حركة سريعة وإثارة',
+    url: 'https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyBlazes.mp4',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=400&q=80',
+    duration: 4,
+    volume: 100,
+    transition: 'slide',
+    filter: 'cinematic',
+  },
+  {
+    id: 'vid-sample-3',
+    type: 'image',
+    title: 'لقطة سينمائية ساحرة',
+    url: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80',
+    thumbnailUrl: 'https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=80',
+    duration: 3,
+    volume: 0,
+    transition: 'fade',
+    filter: 'warm',
+  },
+];
+
+export const PRESET_AUDIO_TRACKS: AudioTrack[] = [
+  {
+    id: 'audio-upbeat',
+    title: 'Pop Rhythm (تريند حماسي)',
+    artist: 'VideoAI Studio Beats',
+    type: 'synthesized',
+    genre: 'upbeat',
+    duration: 30,
+    volume: 80,
+  },
+  {
+    id: 'audio-chill',
+    title: 'Lo-Fi Chill (استرخاء وتركيز)',
+    artist: 'VideoAI Ambient',
+    type: 'synthesized',
+    genre: 'chill',
+    duration: 45,
+    volume: 75,
+  },
+  {
+    id: 'audio-cinematic',
+    title: 'Cinematic Horizon (ملحمي تشويقي)',
+    artist: 'Epic Wave',
+    type: 'synthesized',
+    genre: 'cinematic',
+    duration: 60,
+    volume: 85,
+  },
+  {
+    id: 'audio-energetic',
+    title: 'Bass Kick (إلكتروني سريع)',
+    artist: 'Pulse Electro',
+    type: 'synthesized',
+    genre: 'energetic',
+    duration: 30,
+    volume: 80,
+  },
+];

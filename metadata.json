@@ -1,0 +1,6 @@
+{
+  "name": "VideoAI - صانع ومحرر الفيديوهات الذكي",
+  "description": "تطبيق موبايل حديث وفائق السهولة لإنشاء وتعديل الفيديوهات والصور بالذكاء الاصطناعي مع مونتاج بسيط وسريع.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
